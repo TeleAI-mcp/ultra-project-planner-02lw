@@ -1,2 +1,3 @@
-# ultra-project-planner-02lw
+# Ultra Project Planner 02Lw
+
 A repository to test GitHub automation for issue management.
